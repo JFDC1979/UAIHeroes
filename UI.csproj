@@ -10,14 +10,35 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.8" />
-    <PackageReference Include="System.Data.SqlClient" Version="4.9.1" />
+    <Compile Remove="BLL\**" />
+    <Compile Remove="DALL\**" />
+    <Compile Remove="Entinty\**" />
+    <Compile Remove="Entity\**" />
+    <Compile Remove="Mapper\**" />
+    <EmbeddedResource Remove="BLL\**" />
+    <EmbeddedResource Remove="DALL\**" />
+    <EmbeddedResource Remove="Entinty\**" />
+    <EmbeddedResource Remove="Entity\**" />
+    <EmbeddedResource Remove="Mapper\**" />
+    <None Remove="BLL\**" />
+    <None Remove="DALL\**" />
+    <None Remove="Entinty\**" />
+    <None Remove="Entity\**" />
+    <None Remove="Mapper\**" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\BLL\BLL.csproj" />
-    <ProjectReference Include="..\Entinty\Entinty.csproj" />
+    <None Remove="LUG_1_parcial.docx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="10.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="BLL\BLL.csproj" />
+    <ProjectReference Include="Entity\Entity.csproj" />
   </ItemGroup>
 
 </Project>
